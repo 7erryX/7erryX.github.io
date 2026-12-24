@@ -1,3 +1,5 @@
+https://7erryx.github.io/2026/12/24/CVE-2016-7152-Investigation/
+https://7erryx.github.io/2026/11/11/CVE-2021-26857-Investigation/
 https://7erryx.github.io/2026/10/24/CVE-2026-109619-Investigation/
 https://7erryx.github.io/2026/10/10/CVE-2020-1472-Investigation/
 https://7erryx.github.io/2026/07/07/CVE-2019-0708-Investigation/
